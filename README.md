@@ -1,6 +1,6 @@
-# Stone Paper Scissors Game
+# Stone Paper Scissors Game (Web Version)
 
-A simple **rule-based game** built with Python. Users play against the computer using the classic rules:
+A simple **rule-based game** built using HTML, CSS, and JavaScript. Users play against the computer using the classic rules:
 
 - Stone beats Scissors
 - Scissors beats Paper
@@ -8,17 +8,18 @@ A simple **rule-based game** built with Python. Users play against the computer 
 
 ## Features
 - User vs Computer
+- Interactive buttons for choice
 - Random computer selection
-- Display winner
-- Multiple rounds support
+- Display winner dynamically
+- Score tracking for multiple rounds
 
 ## Technologies Used
-- Python
-- Random module
-- Conditional statements (if-else)
+- HTML
+- CSS
+- JavaScript
 
 ## How to Run
 1. Clone the repository
-2. Open terminal in project folder
-3. Run: `python stone_paper_scissors.py`
+2. Open `index.html` in a web browser
+3. Click Stone, Paper, or Scissors to play
 4. Enjoy the game!
